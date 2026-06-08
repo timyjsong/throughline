@@ -1,0 +1,19 @@
+# caches & generated artifacts (big binaries / per-run output — never commit)
+cache/
+*.npy
+*.m4a
+results*.html
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# raw working notes — kept locally, NOT for the public repo (curated versions live in docs/)
+*-research.md
+*-deepdive.md
+*-eval.md
+model-research-*.md
+infra-requirements.md
+README.portfolio.md
